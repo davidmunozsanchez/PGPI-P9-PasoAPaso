@@ -6,3 +6,5 @@ Tarea
   nombre: texto corto en lectura fácil
   pictograma: identificador de ARASAAC
   alumno: a quién pertenece
+  horario: hora de inicio y hora de fin
+  dias: días de la semana en que se repite
