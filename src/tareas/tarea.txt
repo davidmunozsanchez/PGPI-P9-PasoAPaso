@@ -8,3 +8,5 @@ Tarea
   alumno: a quién pertenece
   horario: hora de inicio y hora de fin
   dias: días de la semana en que se repite
+  estado: pendiente, empezada o terminada
+  # El alumno confirma el inicio y el fin; el tutor ve el estado en su panel.
