@@ -1,0 +1,7 @@
+# Reloj visual (simula el código de la tarea 3.4)
+#
+# Muestra cuánto queda de una tarea sin tener que leer la hora.
+
+Reloj
+  tarea: la tarea en curso
+  tiempo_restante: minutos que faltan
