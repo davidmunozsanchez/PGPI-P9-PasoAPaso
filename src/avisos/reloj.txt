@@ -5,3 +5,5 @@
 Reloj
   tarea: la tarea en curso
   tiempo_restante: minutos que faltan
+  forma: círculo que se vacía, como un quesito, en lugar de números
+  visible: el tutor decide si el alumno lo ve siempre o solo si lo pide
