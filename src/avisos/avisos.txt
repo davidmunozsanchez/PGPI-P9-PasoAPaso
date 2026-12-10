@@ -4,3 +4,6 @@ Avisos
 
 Hora:
   Hora para lanzar el aviso
+
+Descripción:
+  Descripción del aviso
