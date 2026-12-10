@@ -8,3 +8,6 @@ Paso
 
 Responsable
   nombre responsable
+
+Hecho
+  Marca si se ha hecho
