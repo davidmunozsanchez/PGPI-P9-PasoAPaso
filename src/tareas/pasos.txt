@@ -1,0 +1,13 @@
+# Pasos de una tarea (simula el código de la tarea 3.2.1)
+#
+# Cada tarea se divide en pasos que el alumno sigue en orden.
+
+Paso
+  orden: 1, 2, 3...
+  texto: instrucción corta
+
+Responsable
+  nombre responsable
+
+Hecho
+  Marca si se ha hecho
