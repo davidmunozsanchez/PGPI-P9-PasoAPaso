@@ -41,6 +41,20 @@ Cómo se trabaja:
 Cada persona toca ficheros distintos dentro de una tarea, así que las uniones no tienen conflictos.
 Las ramas no se borran al unirlas, para que se pueda ver todo el recorrido.
 
+### Lo recomendable: una rama de desarrollo antes de `main`
+
+Aquí las tareas se unen directamente a `main` porque lo pide el cuaderno de la práctica. En un
+proyecto real lo recomendable es tener una rama de desarrollo, `dev`:
+
+- las ramas de las tareas se unen a `dev`, donde se integran y se prueban juntas;
+- a `main` solo pasan los cambios mayores ya estables, desde `dev`, cuando se cierra una versión, y
+  cada paso a `main` lleva su etiqueta;
+- las correcciones urgentes (como una incidencia en producción) pueden salir de `main` y volver
+  también a `dev`.
+
+Así `main` contiene siempre una versión publicada y `dev`, el trabajo del día a día. Es el modelo
+Git Flow que recoge el Tema 9 de la asignatura.
+
 ## Versiones
 
 Las versiones siguen el versionado semántico (MAYOR.MENOR.PARCHE):
