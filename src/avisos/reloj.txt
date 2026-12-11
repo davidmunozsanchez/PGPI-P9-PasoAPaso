@@ -7,3 +7,4 @@ Reloj
   tiempo_restante: minutos que faltan
   forma: círculo que se vacía, como un quesito, en lugar de números
   visible: el tutor decide si el alumno lo ve siempre o solo si lo pide
+  al_terminar: aviso de fin con sonido, vibración y pictograma de «terminado» (PAP-1)
