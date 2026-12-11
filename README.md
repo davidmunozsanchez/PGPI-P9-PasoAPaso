@@ -53,6 +53,8 @@ Las versiones siguen el versionado semántico (MAYOR.MENOR.PARCHE):
 
 ## Incidencias
 
-Las incidencias se llevan en Jira, conectado con este repositorio. La rama y el *commit* que
+Las incidencias se llevan en el proyecto de Jira
+[Paso a Paso (PAP)](https://da01musa.atlassian.net/jira/software/projects/PAP), conectado con este
+repositorio. La rama y el *commit* que
 resuelven una incidencia llevan su clave al principio (por ejemplo, `PAP-1-...` y
 `PAP-1 Corrige ...`), y así Jira los muestra en la incidencia.
