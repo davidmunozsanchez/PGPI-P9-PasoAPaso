@@ -36,7 +36,7 @@ Cómo se trabaja:
 2. Cada miembro crea su rama personal desde la de la tarea, hace al menos dos *commits* y la une
    a la rama de la tarea.
 3. Cuando los dos han terminado, el responsable une la rama de la tarea a `main`.
-4. Con las dos tareas en `main`, se etiqueta la versión **v1.0.0**.
+4. Con las dos tareas en `main`, se etiqueta la versión **v1.1.0**.
 
 Cada persona toca ficheros distintos dentro de una tarea, así que las uniones no tienen conflictos.
 Las ramas no se borran al unirlas, para que se pueda ver todo el recorrido.
@@ -45,8 +45,10 @@ Las ramas no se borran al unirlas, para que se pueda ver todo el recorrido.
 
 Las versiones siguen el versionado semántico (MAYOR.MENOR.PARCHE):
 
-- **v1.0.0**: las dos tareas terminadas y unidas a `main`.
-- **v1.0.1**: la corrección de la incidencia de Jira. Sube el número de parche porque solo
+- **v1.0.0**: la primera etiqueta, puesta al empezar, solo con este README.
+- **v1.1.0**: las dos tareas terminadas y unidas a `main`. Sube el número menor porque añade
+  funciones.
+- **v1.1.1**: la corrección de la incidencia PAP-1 de Jira. Sube el número de parche porque solo
   corrige un error.
 
 ## Incidencias
