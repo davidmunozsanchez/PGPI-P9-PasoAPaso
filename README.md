@@ -29,6 +29,10 @@ unen las ramas.
 | `tarea2-avisos-reloj` | Tarea 2: avisos y reloj visual (tarea 3.4 del plan) | David y Carlos | **Carlos** |
 | `Tarea2_Carlos` | Parte de Carlos en la tarea 2: los avisos (`src/avisos/avisos.txt`) | Carlos | Carlos |
 | `Tarea2_David` | Parte de David en la tarea 2: el reloj visual (`src/avisos/reloj.txt`) | David | David |
+| `PAP-1-aviso-fin-reloj` | Corrección de la incidencia PAP-1 de Jira (versión v1.1.1) | David | David |
+| `PAP-2-enlace-jira-readme` | Tarea PAP-2 de Jira: enlace al proyecto desde este README | David | David |
+| `docs-rama-dev-recomendada` | Explicación de la rama `dev` recomendada, en este README | David | David |
+| `docs-readme-ramas` | Las tres filas anteriores de esta tabla | David | David |
 
 Cómo se trabaja:
 
